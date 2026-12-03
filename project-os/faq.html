@@ -450,15 +450,13 @@
 <p>| Kimi Desktop（chat） | <code>daimon-share/plugin-sources/personal/project-os/</code>（**插件包**，掃描式個人倉） | 插件頁「自定義插件」／<code>/plugin builder</code> |</p>
 <p>**kimi-desktop 勿直改 daimon <code>plugins/installed.json</code>**——chat 面板</p>
 <p>看不見、官方 CLI 拒重複 id（2026-10-14 實彈教訓）。</p>
-<p>**一鍵指令（vNext 起可用；裁決 Q1–Q4 全按建議）**：</p>
-<p><code>project-os mcp install</code>（偵測到的 host 冪等接入；<code>--host &lt;id&gt;</code> 單台、</p>
-<p><code>--force</code> 覆寫衝突）／<code>project-os mcp list</code>（查看各 host 接入狀態）／</p>
-<p><code>project-os mcp uninstall</code>（移除本工具條目，foreign 拒動）。</p>
-<p>HOSTS 閉集五成員（codex／claude-desktop／claude-code／kimi-code／</p>
-<p>kimi-desktop）在 code 即 spec——加 host＝考證一個、註冊一個、補測試。</p>
-<p>**驗收**：GUI host 重開後在設定裡看得到（且四工具 status／</p>
-<p>drift_findings／declarations／docs 可呼叫）；CLI host 用自帶命令</p>
-<p>讀取（如 <code>claude mcp list</code>）。</p>
+<p>**歷史接入方式**：上述獨立 MCP／Skill 接入資料只供既有安裝辨識，</p>
+<p>不作新 Plugin 安裝指令。當版安裝、更新及退出統一讀</p>
+<p><code>project-os docs PLUGIN-RELEASE.md</code>，沿原 Host 正常通道處理。</p>
+<p>不要同時建立獨立 MCP 與 Plugin 內同義入口。</p>
+<p>**驗收**：依同版 <code>list_mechanisms</code>／<code>get_workflow</code> 及實際 tools/list</p>
+<p>核工具集合、效果與版本；頁面、連線與新 Session 分別取證。</p>
+<p>不以歷史四工具集合或設定存在代替當版載入驗收。</p>
 <p>**車載 Skill 與雙入口（2026-11-22 Q1–Q7 已採）**：</p>
 <p>想理解產品、名詞與使用時機，使用 **project-os-guide**；先說想解決的</p>
 <p>問題，沒有具體問題時按專案生命週期導覽。它提供全貌、場景演練與能力</p>
@@ -567,4 +565,4 @@
 <p>  （canon＋矩陣）；專案層自持 <code>governance/doctrine-map.toml</code></p>
 <p>  （同一 schema）；盤點／審閱用 <code>project-os doctrine map</code>。</p>
 <p>  無登記＝缺口不是豁免；機器不可驗的條文標 `machine_checkable =</p>
-<p>  false`＋理由（豁免＝人審債，audit 尾段列豁免清冊）。</p></section><footer>來源版本 0.18.26；公開版：機械清理內部立案編號／人名泛化（scrub 規則見 GovernanceDocs_Hub）；正本＝引擎車載 FAQ.md，以 <code>project-os docs FAQ.md</code> 為準。</footer></main></html>
+<p>  false`＋理由（豁免＝人審債，audit 尾段列豁免清冊）。</p></section><footer>來源版本 0.18.27；公開版：機械清理內部立案編號／人名泛化（scrub 規則見 GovernanceDocs_Hub）；正本＝引擎車載 FAQ.md，以 <code>project-os docs FAQ.md</code> 為準。</footer></main></html>
